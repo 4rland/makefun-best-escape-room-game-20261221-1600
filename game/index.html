@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signal Station 7 — an escape room in one frame</title>
+<style>
+  :root { color-scheme: dark; }
+  html, body {
+    margin: 0;
+    height: 100%;
+    background: radial-gradient(circle at 50% 40%, #0c1618 0%, #05090a 70%, #020405 100%);
+    overflow: hidden;
+    font-family: Georgia, "Times New Roman", serif;
+  }
+  body { display: flex; align-items: center; justify-content: center; }
+  #room {
+    display: block;
+    box-shadow: 0 30px 90px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(198, 162, 94, 0.16);
+    image-rendering: auto;
+    touch-action: none;
+  }
+  .fallback {
+    position: fixed;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    color: #e9e0cd;
+    text-align: center;
+    padding: 2rem;
+    line-height: 1.6;
+  }
+</style>
+</head>
+<body>
+  <canvas id="room" width="1280" height="720" aria-label="Signal Station 7: one room, a locked steel door, a wall safe, a padlocked desk drawer. Click the room to work the locks."></canvas>
+  <noscript>
+    <div class="fallback">Signal Station 7 needs JavaScript. The room is drawn on a canvas, and there is no build step to run.</div>
+  </noscript>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
